@@ -14,7 +14,7 @@ Extraction and interpretation of image metadata to identify digital artefacts an
 - Digital artefact extraction
 - Reverse image searching
 
-![Metadata Forensics](Metadata_Forensics.png)
+![Metadata Forensics](Metadata%20Forensics.jpg)
 
 ### Steganography
 
