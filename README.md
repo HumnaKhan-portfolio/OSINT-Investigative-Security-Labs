@@ -5,38 +5,41 @@ A collection of independent cybersecurity investigations exploring open-source i
 
 ## Investigative Areas
 
-### Metadata & Image Forensics
+### Sakura | OSINT & Steganography
 
-Extraction and interpretation of image metadata to identify digital artefacts and contextual information.
+Investigation of digital artefacts and publicly available information to identify hidden data and establish digital footprints.
 
-- EXIF metadata analysis
-- ExifTool
+- Metadata analysis
+- Steganography
 - Digital artefact extraction
-- Reverse image searching
+- Username investigation
+- Cross-source information correlation
 
-![Metadata Forensics](Metadata%20Forensics.jpg)
-
-### Steganography
-
-Investigation of concealed information within digital files using forensic analysis techniques.
-
-- Hidden data identification
-- File analysis
-- Information extraction
-
-![Steganography Analysis](Steganography_Analysis.png)
+<img src="Steganography_Analysis.jpg" width="400">
 
 ### OhSINT | Digital Footprint Investigation
 
 Open-source investigation involving the correlation of publicly available information across multiple sources.
 
+- EXIF metadata analysis
 - Username investigation
 - Digital footprint analysis
 - Image geolocation
 - Social media intelligence (SOCMINT)
-- Cross-source information correlation
 
-![OhSINT Investigation](OhSINT_Investigation.png)
+<img src="OhSINT_Digital_Footprint.jpg" width="400">
+
+### Searchlight | SOCMINT & IMINT
+
+Investigation of visual information and publicly available sources to establish geographical and contextual details.
+
+- Imagery intelligence (IMINT)
+- Social media intelligence (SOCMINT)
+- Visual evidence analysis
+- Geolocation
+- Information verification
+
+<img src="SOCMINT_Investigation.jpg" width="400">
 
 ---
 
@@ -51,7 +54,7 @@ Open-source investigation involving the correlation of publicly available inform
 
 These exercises focus on structured information gathering, evidence correlation, analytical reasoning and verification of findings.
 
-The repository documents investigative methodologies rather than challenge solutions or flags.
+The repository showcases completed investigative exercises without disclosing challenge solutions or flags.
 
 ## Author
 
